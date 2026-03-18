@@ -1,0 +1,14 @@
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\bin\Debug\net10.0\EjemploDeBuilderModelo.exe
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\bin\Debug\net10.0\EjemploDeBuilderModelo.deps.json
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\bin\Debug\net10.0\EjemploDeBuilderModelo.runtimeconfig.json
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\bin\Debug\net10.0\EjemploDeBuilderModelo.dll
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\bin\Debug\net10.0\EjemploDeBuilderModelo.pdb
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\obj\Debug\net10.0\EjemploDeBuilderModelo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\obj\Debug\net10.0\EjemploDeBuilderModelo.AssemblyInfoInputs.cache
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\obj\Debug\net10.0\EjemploDeBuilderModelo.AssemblyInfo.cs
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\obj\Debug\net10.0\EjemploDeBuilderModelo.csproj.CoreCompileInputs.cache
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\obj\Debug\net10.0\EjemploDeBuilderModelo.dll
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\obj\Debug\net10.0\refint\EjemploDeBuilderModelo.dll
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\obj\Debug\net10.0\EjemploDeBuilderModelo.pdb
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\obj\Debug\net10.0\EjemploDeBuilderModelo.genruntimeconfig.cache
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\EjemploDeBuilderModelo\obj\Debug\net10.0\ref\EjemploDeBuilderModelo.dll
