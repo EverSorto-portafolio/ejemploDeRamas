@@ -1,0 +1,15 @@
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\bin\Debug\net10.0\PatronAbstracFactory2.exe
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\bin\Debug\net10.0\PatronAbstracFactory2.deps.json
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\bin\Debug\net10.0\PatronAbstracFactory2.runtimeconfig.json
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\bin\Debug\net10.0\PatronAbstracFactory2.dll
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\bin\Debug\net10.0\PatronAbstracFactory2.pdb
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\PatronAbstracFactory2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\PatronAbstracFactory2.AssemblyInfoInputs.cache
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\PatronAbstracFactory2.AssemblyInfo.cs
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\PatronAbstracFactory2.csproj.CoreCompileInputs.cache
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\PatronAbstracFactory2.sourcelink.json
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\PatronAbstracFactory2.dll
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\refint\PatronAbstracFactory2.dll
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\PatronAbstracFactory2.pdb
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\PatronAbstracFactory2.genruntimeconfig.cache
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAbstracFactory2\obj\Debug\net10.0\ref\PatronAbstracFactory2.dll
