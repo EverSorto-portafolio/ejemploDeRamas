@@ -1,0 +1,15 @@
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\bin\Debug\net10.0\PatronAFSemana10.exe
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\bin\Debug\net10.0\PatronAFSemana10.deps.json
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\bin\Debug\net10.0\PatronAFSemana10.runtimeconfig.json
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\bin\Debug\net10.0\PatronAFSemana10.dll
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\bin\Debug\net10.0\PatronAFSemana10.pdb
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\PatronAFSemana10.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\PatronAFSemana10.AssemblyInfoInputs.cache
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\PatronAFSemana10.AssemblyInfo.cs
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\PatronAFSemana10.csproj.CoreCompileInputs.cache
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\PatronAFSemana10.sourcelink.json
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\PatronAFSemana10.dll
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\refint\PatronAFSemana10.dll
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\PatronAFSemana10.pdb
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\PatronAFSemana10.genruntimeconfig.cache
+D:\Proyecots\ProyectosNET\ProyectoPegazo\EjemploPatronbuilder\PatronAFSemana10\obj\Debug\net10.0\ref\PatronAFSemana10.dll

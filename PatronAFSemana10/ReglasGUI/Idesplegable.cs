@@ -4,7 +4,8 @@ using System.Text;
 
 namespace PatronAFSemana10.ReglasGUI
 {
-    internal interface Idesplegable
+    public  interface Idesplegable
     {
+        void Render();
     }
 }

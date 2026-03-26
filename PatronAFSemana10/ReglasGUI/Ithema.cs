@@ -6,7 +6,7 @@ namespace PatronAFSemana10.ReglasGUI
 {
     public interface Ithema
     {
-        ITextBox CrearButton();
+        IButton CrearButton();
         ITextBox CrearTextBox();
         Idesplegable CrearDesplegable();
     }

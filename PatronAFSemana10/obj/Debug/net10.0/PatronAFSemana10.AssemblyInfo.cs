@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PatronAFSemana10")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2cf2d9a700053280a6bee4dc4a4ca3f38d6a7534")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f99e3ecfe67f2898b89452b84a5680d5187febf7")]
 [assembly: System.Reflection.AssemblyProductAttribute("PatronAFSemana10")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PatronAFSemana10")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -5,7 +5,11 @@ using PatronAFSemana10.ReglasGUI;
 
 namespace PatronAFSemana10.Mac
 {
-    public  class TextBoxDesdeMac : ITextBox
+    public class TextBoxDesdeMac : ITextBox
     {
+        public void Render()
+        {
+            Console.WriteLine("Redner de TextBox desde mac");
+        }
     }
 }

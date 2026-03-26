@@ -14,12 +14,12 @@ namespace PatronAFSemana10.Mac.themaMac
 
         public Idesplegable CrearDesplegable()
         {
-            throw new NotImplementedException();
+            return new DesplegableMac();
         }
 
         public ITextBox CrearTextBox()
         {
-            throw new NotImplementedException();
+            return new TextBoxDesdeMac();
         }
     }
 }
